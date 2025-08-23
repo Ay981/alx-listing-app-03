@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.out/
+.env*
+.vercel/
+yarn.lock
+pnpm-lock.yaml
